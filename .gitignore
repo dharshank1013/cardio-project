@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+data/
+saved_models/
+*.h5
+*.pt
+*.pth
+*.ckpt
+dataset/
+data/
+*.jpg
+*.png
+*.jpeg
+*.zip
